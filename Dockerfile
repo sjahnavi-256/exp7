@@ -1,4 +1,4 @@
-FROM open.jdk:11-jdk-slim
+FROM openjdk:11-jdk-slim
 WORKDIR /app
 COPY . .
 RUN javac Samplename.java
